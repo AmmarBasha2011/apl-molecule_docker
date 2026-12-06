@@ -1,0 +1,20 @@
+{
+  "name": "molecule_docker",
+  "package": "molecule-docker",
+  "version": "1.0.0",
+  "title": "مكتبة molecule_docker — مكتبة molecule_docker للغة APL للغة APL",
+  "description": "مكتبة molecule_docker للغة APL. كلمات عربية للغة APL تلف حزمة molecule_docker.",
+  "entry": "molecule_docker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "molecule-docker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "molecule_docker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-molecule_docker"
+}
