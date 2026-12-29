@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة molecule_docker للغة APL
 
 مكتبة molecule_docker للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `molecule_docker`.
